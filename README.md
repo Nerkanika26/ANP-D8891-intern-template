@@ -1,12 +1,12 @@
-# Hi, I'm Nerkanika N👋
+# Hi, I'm [Full Name] 👋
 
-Aspiring Data Analyst / AI Engineer building practical projects in
+[Aspiring Data Analyst / AI Engineer / SQL Developer / Software Engineer] building practical projects in
 Excel, SQL, Python, Power BI, Machine Learning and Generative AI.
 
-🎓B.E Computer Science and Engineering — Vivekanandha college of technology for women,Final year
- Currently: PCGAI — Professional Certificate in Generative AI Engineering & Analytics
- Learning: Excel
- Reach me: nerkanikas@gmail.com · https://www.linkedin.com/in/nerkanika-n
+[Degree, Branch] — [College], [Year]
+Currently: Internship in Generative AI Engineering & Analytics
+ Learning: [this month's module]
+Reach me: [email] · [LinkedIn URL]
 
 ## Projects
 | Project | Tools | What it shows |
@@ -16,3 +16,4 @@ Excel, SQL, Python, Power BI, Machine Learning and Generative AI.
 
 ## Skills
 Excel · SQL (MySQL) · Python · Pandas · Power BI · Statistics · Machine Learning · LLMs & RAG · Git
+
